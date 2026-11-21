@@ -38,8 +38,8 @@ export archiveDir=
 export archiveDir1=
 export archiveDir2=/pl/active/rittger_nrt/ 
 export archiveDir3=/pl/active/rittger_ops/ 
-export myHome=/home/$level3user/
-export projectDir=/projects/$level3user/
+export myHome=/home/$level3User/
+export projectDir=/projects/$level3User/
 export slurmName1=blanca
 export slurmName2=blanca
 export slurmAccount1=blanca-rittger
@@ -50,10 +50,10 @@ export slurmPartition2=
 export slurmQos1=preemptable
 export slurmQos2=preemptable
 export slurmAlternativeQos2=
-export slurmScratchDir1=/scratch/alpine/$level3user/
-export slurmAlternativeScratchDir1=/scratch/alpine/$level3user/
+export slurmScratchDir1=/scratch/alpine/$level3User/
+export slurmAlternativeScratchDir1=/scratch/alpine/$level3User/
 # @obsolete. export slurmScratchDir2=
-export slurmScratchDirForLevel3=/scratch/alpine/$level3user/
+export slurmScratchDirForLevel3=/scratch/alpine/$level3User/
 export loginNodeDomain=login.rc.colorado.edu
 ```
 
