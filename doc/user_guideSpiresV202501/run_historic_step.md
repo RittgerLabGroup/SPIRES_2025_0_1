@@ -256,7 +256,7 @@ thisEnvironment=SpiresV202501
 optionForEndYear="-f 2023"
 scriptId=spiInver
 optionForLagTimeBetweenSubmissionOfYears=
-bash/submitHistoric.sh -B $bigRegionId -C $confOfMonthId $optionForWaterYearDateString -E $thisEnvironment $optionForEndYear -s $scriptId $optionForLagTimeBetweenSubmissionOfYears=
+bash/submitHistoric.sh -B $bigRegionId -C $confOfMonthId $optionForWaterYearDateString -E $thisEnvironment $optionForEndYear -s $scriptId $optionForLagTimeBetweenSubmissionOfYears
 ```
 
 And 30 minutes later:
@@ -282,7 +282,7 @@ thisEnvironment=SpiresV202501
 optionForEndYear="-f 2000"
 scriptId=spiInver
 optionForLagTimeBetweenSubmissionOfYears=
-bash/submitHistoric.sh -B $bigRegionId -C $confOfMonthId $optionForWaterYearDateString -E $thisEnvironment $optionForEndYear -s $scriptId $optionForLagTimeBetweenSubmissionOfYears=
+bash/submitHistoric.sh -B $bigRegionId -C $confOfMonthId $optionForWaterYearDateString -E $thisEnvironment $optionForEndYear -s $scriptId $optionForLagTimeBetweenSubmissionOfYears
 ```
 
 
@@ -295,7 +295,7 @@ thisEnvironment=SpiresV202501
 optionForEndYear="-f 2023"
 scriptId=spiInver
 optionForLagTimeBetweenSubmissionOfYears=
-bash/submitHistoric.sh -B $bigRegionId -C $confOfMonthId $optionForWaterYearDateString -E $thisEnvironment $optionForEndYear -s $scriptId $optionForLagTimeBetweenSubmissionOfYears=
+bash/submitHistoric.sh -B $bigRegionId -C $confOfMonthId $optionForWaterYearDateString -E $thisEnvironment $optionForEndYear -s $scriptId $optionForLagTimeBetweenSubmissionOfYears
 ```
 
 And 30 minutes later:
@@ -319,7 +319,7 @@ thisEnvironment=SpiresV202501
 optionForEndYear="-f 2000"
 scriptId=spiInver
 optionForLagTimeBetweenSubmissionOfYears=
-bash/submitHistoric.sh -B $bigRegionId -C $confOfMonthId $optionForWaterYearDateString -E $thisEnvironment $optionForEndYear -s $scriptId $optionForLagTimeBetweenSubmissionOfYears=
+bash/submitHistoric.sh -B $bigRegionId -C $confOfMonthId $optionForWaterYearDateString -E $thisEnvironment $optionForEndYear -s $scriptId $optionForLagTimeBetweenSubmissionOfYears
 ```
 
 **Step `spiTimeI`**. This step is different from the previous ones, because for SPIReS v2025.0.1, we divide each tile forming the big region into 36 cells to carry out temporal interpolation over a waterYear. In all, for `westernUS`, this step submits a minimum of 1+36x5=181 jobs simultaneously (automatically). Slurm will handle all these jobs following its workload balancing functionalities, and not all jobs start at the same time but rather start over a certain period of time.
